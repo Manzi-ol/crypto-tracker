@@ -54,3 +54,12 @@ python tracker.py --save                 # Save to CSV
 ---
 
 *Part of [Manzi's 100 GitHub Projects Roadmap](https://github.com/Manzi-ol) · Project #19*
+
+## Install
+
+```bash
+pip install manzi-crypto-tracker
+crypto-tracker --help
+```
+
+Prebuilt wheels and sdists are attached to every GitHub Release. `publish.yml` ships the package to PyPI via Trusted Publishing (no API token).

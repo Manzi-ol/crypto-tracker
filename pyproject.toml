@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manzi-crypto-tracker"
+version = "0.1.0"
+description = "Real-time cryptocurrency prices in your terminal — powered by CoinGecko's free API. No API key needed."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Manzi Olivier", email = "manzi.dior@gmail.com" }]
+keywords = ["cli", "python", "manzi-olivier"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+]
+dependencies = ["requests>=2.31.0"]
+
+[project.scripts]
+crypto-tracker = "tracker:main"
+
+[project.urls]
+Homepage = "https://github.com/Manzi-ol/crypto-tracker"
+Releases = "https://github.com/Manzi-ol/crypto-tracker/releases"
+
+[tool.setuptools]
+py-modules = ["tracker"]
